@@ -1,0 +1,10 @@
+--- Validation Summary ---
+Total issues: 55
+By severity:
+  ERROR: 1
+  INFO: 54
+By validator:
+  dandi: 55
+By standard:
+  DANDI-LAYOUT: 54
+  N/A: 1
